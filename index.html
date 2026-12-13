@@ -262,7 +262,8 @@
         max-width: 720px; margin: 0 auto; display: flex; align-items: center; gap: 12px;
       }
       .bottom-bar .txt { line-height: 1.35; min-width: 0; flex: 1 1 auto; }
-      .bottom-bar .txt .t1 { font-weight: 900; font-size: .9rem; }
+      .bottom-bar .txt .t1 { font-weight: 900; font-size: .9rem; word-break: keep-all; overflow-wrap: normal; }
+      .bottom-bar .txt .t1 span { white-space: nowrap; }
       .bottom-bar .txt .t2 { font-size: .74rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .bottom-bar .btn-line { flex: 0 0 auto; padding: 12px 16px; min-height: 52px; font-size: 1rem; }
       @media (max-width: 560px) {
@@ -317,7 +318,7 @@
         <div class="wrap narrow">
           <div class="sec-head">
             <h2>飲み方は、1杯からで大丈夫です</h2>
-            <p>表示の目安はスプーン3杯。でも、無理に濃くしなくて大丈夫です。まずは1杯から、自分の生活に合う濃さでどうぞ。</p>
+            <p>下の「1杯・2杯・3杯」は、<strong>大袋の付属スプーン基準</strong>です。お試し用は付属スプーン3杯で大袋1杯分（約15g）になります。表示の目安は大袋スプーン3杯ですが、無理に濃くしなくて大丈夫です。まずは1杯から、自分の生活に合う濃さでどうぞ。</p>
           </div>
 
           <div class="step-tabs" role="tablist" aria-label="飲む量の目安">
@@ -329,17 +330,17 @@
           <div class="step-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
             <p class="scene">朝・普段の日は、1杯</p>
             <div class="step-bcaa"><span class="num">2000</span><span class="unit">mg ／ BCAA</span></div>
-            <p>付属スプーン1杯（約15g）をマグカップに入れて、熱湯で溶かすだけ。いつものコーヒーと置き換えるのが、いちばん続けやすい飲み方です。アイスでもどうぞ。</p>
+            <p>大袋の付属スプーン1杯（約15g）をマグカップに入れて、熱湯で溶かすだけ。いつものコーヒーと置き換えるのが、いちばん続けやすい飲み方です。アイスでもどうぞ。</p>
           </div>
           <div class="step-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
             <p class="scene">レッスンや運動の日は、2杯</p>
             <div class="step-bcaa"><span class="num">4000</span><span class="unit">mg ／ BCAA</span></div>
-            <p>スプーン2杯を、熱湯400mLほどでシェイカーに。動く日に合わせて、量を少し上げるくらいで十分です。</p>
+            <p>大袋の付属スプーン2杯を、熱湯400mLほどでシェイカーに。動く日に合わせて、量を少し上げるくらいで十分です。</p>
           </div>
           <div class="step-panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
             <p class="scene">3杯は、ここぞという日だけ</p>
             <div class="step-bcaa"><span class="num">6000</span><span class="unit">mg ／ BCAA（最大）</span></div>
-            <p>スプーン3杯（約50g）でBCAA最大6000mg。ガチバトルやイベントで丸一日動き続けた人向けの量です。毎日の標準ではありません。</p>
+            <p>大袋の付属スプーン3杯（約50g）でBCAA最大6000mg。ガチバトルやイベントで丸一日動き続けた人向けの量です。毎日の標準ではありません。</p>
           </div>
 
           <div class="spoon-note">
@@ -457,7 +458,7 @@
     <div class="bottom-bar">
       <div class="inner">
         <div class="txt">
-          <div class="t1">お試し用プロテイン250gプレゼント中</div>
+          <div class="t1"><span>お試し用プロテイン250g</span> <span>プレゼント中</span></div>
           <div class="t2">アレンジレシピ・イベント情報も配信</div>
         </div>
         <a class="btn-line" href="https://line.me/R/ti/p/%40114gqfnh" rel="noopener noreferrer">LINEで受け取る</a>
